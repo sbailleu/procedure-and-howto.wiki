@@ -1,0 +1,1 @@
+![Red Hat logo](https://www.redhat.com/en)
