@@ -1,1 +1,1 @@
-![Red Hat logo](https://www.redhat.com/en)
+![Red Hat logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrtQgDXqv3xP-VM1G4Ljl2cyVe4PzbIskIOCJObVUno9LQZ_tO)
