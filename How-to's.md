@@ -1,1 +1,1 @@
-![Red Hat logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrtQgDXqv3xP-VM1G4Ljl2cyVe4PzbIskIOCJObVUno9LQZ_tO)
+![Schema](https://raw.githubusercontent.com/wiki/sbailleu/procedure-and-howto/docs/Sungard_diagram_of_infrastructure_v2.jpg)![Red Hat logo](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSrtQgDXqv3xP-VM1G4Ljl2cyVe4PzbIskIOCJObVUno9LQZ_tO)
