@@ -1,3 +1,3 @@
 Description of process
 
-<img src="https://docs.google.com/a/redhat.com/drawings/d/1FarAp2ylLQoz_gv_-Qf-jkUR0NZA0bftmx07uPGx9fU/edit?usp=sharing">
+<img src="https://www.lucidchart.com/documents/edit/58a6984f-6d67-4c1f-9946-1b5bf8dafe2c#">
